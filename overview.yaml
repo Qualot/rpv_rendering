@@ -1,0 +1,11 @@
+resolution: [885, 2658]
+supersample: 2
+camera:
+  target: [0, 0, 26.08]
+  azimuth: 10
+  elevation: 21
+  height: 25.1
+alpha:
+  RPV_bottom_1___Part: 0.53
+  Dryer_1___Part: 0.29
+  Shroud_1___Part: 0.29
