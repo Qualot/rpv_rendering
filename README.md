@@ -1,5 +1,6 @@
 # RPV overview
 
+(codex により実装)
 RTX GPU と NVIDIA ドライバ、uv がある環境で、RPV.usdc と同じディレクトリから実行します。検証環境は Linux x86_64、RTX 4090、Python 3.11 です。Debian では libegl1、libgl1、libopengl0 が必要です。
 
 ```sh
