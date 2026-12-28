@@ -1,0 +1,10 @@
+resolution: [885, 2658]
+supersample: 2
+camera:
+  target: [0, 0, 26.08]
+  azimuth: 10
+  elevation: 21
+  height: 25.1
+alpha:
+  /root: 0
+  "Shroud_head_assembly_1": 1
