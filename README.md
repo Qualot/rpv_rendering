@@ -1,6 +1,6 @@
 # RPV overview
 
-(codex により実装)
+(codex により実装, RPV の usd ファイルは CC-BY 4.0 License. https://github.com/Qualot/fukushima_daiichi_solidworks/ を基に Blender で編集・変換したファイル)
 
 RTX GPU と NVIDIA ドライバ、uv がある環境で、RPV.usdc と同じディレクトリから実行します。検証環境は Linux x86_64、RTX 4090、Python 3.11 です。Debian では libegl1、libgl1、libopengl0 が必要です。
 
